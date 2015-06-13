@@ -27,7 +27,7 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 chaika-1.7.3 および chaika-1.6.3 専用。chaika のプログラムコードを直接改造して 2ch API サポート機能を組み込むものです。
 
-* **api010.zip** - v0.10 2015/05/24 - MD5:de02296b0268af64c1fb5ecb223c3917
+* **[api010.zip](files/api010.zip)** - v0.10 2015/05/24 - MD5:de02296b0268af64c1fb5ecb223c3917
 
 
 サポートなど
