@@ -42,10 +42,8 @@ GitHub のブランチ構成
 
 #### [develop+api](https://github.com/masami-dev/chaika-api/tree/develop+api) ブランチ
 
-[chaika の開発ブランチ(develop)](https://github.com/chaika/chaika/tree/develop) に対して、上記の「2ch API 拡張パッチ」を適用したものです。これ以外の変更は行なっておらず、README などもオリジナルのままです。
+[chaika の開発ブランチ(develop)](https://github.com/chaika/chaika/tree/develop) に対して、上記の「2ch API 拡張パッチ」を適用したものです。トップの README.md には、ベースとなっている chaika 開発ブランチのコミットハッシュ・日時などを追加してあります。
 
 chaika の開発状況（内部の仕様変更など）に応じて 2ch API 拡張パッチの方を修正したり、2ch API 拡張パッチそのものの小規模な改良などをこのブランチで行なっています。
 
-[original_commit_hash.txt](https://github.com/masami-dev/chaika-api/blob/develop%2Bapi/original_commit_hash.txt) というファイルが追加されていて、これには、ベースとなっている chaika 開発ブランチ(develop) のコミットハッシュとその日時が収められています。
-
-[chaika 本家の開発ブランチ(develop)](https://github.com/chaika/chaika/tree/develop) とは常に同期しているわけではございません。本家開発ブランチ(develop)の作業状況にもよりますが、概ね1～2週間間隔で同期を行なっています。
+[chaika 本家の開発ブランチ(develop)](https://github.com/chaika/chaika/tree/develop) とは常に同期しているわけではございません。本家開発ブランチの作業状況にもよりますが、概ね1～2週間間隔で同期を行なっています。
