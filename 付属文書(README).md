@@ -62,16 +62,22 @@
 	2. その *AppKey* と *HMKey* 自体が使えない鍵（無効化された鍵）である可能性があるので、*AppKey* *HMKey* *User-Agent* を別のものに変更して試してみる。
 
 
+### 公式サイト（一次配布元）
+
+>chaika-api Wiki  
+>https://github.com/masami-dev/chaika-api/wiki
+
+
 ### サポートなど
 
-この 2ch API extension for chaika に関する情報交換は、以下の場所にて行われています(2015/05/23現在)。このソフトの開発者のハンドル名は「masami ◆U7rHG6DINI」です。
+この 2ch API extension for chaika に関する情報交換は、以下の場所にて行われています(2015/11/24現在)。このソフトの開発者のハンドル名は「masami ◆U7rHG6DINI」です。
 
 >chaika 2chAPI対応パッチスレ ★2  
->http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/
+>http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/  
+>bbs2chreader/chaika Part49  
+>http://anago.2ch.net/test/read.cgi/software/1434991857/
 
 chaika について何か不具合などを質問・報告するときは、chaika 1.7.0 以降であれば「不具合報告テンプレート」を使用してください。chaika の書き込みウィザード右下の「ツール」ボタンをクリック →「不具合報告テンプレートの挿入」を選び、【不具合の内容・再現手順】の下に内容を書き込んでください。
-
-このソフトの開発者は最低限のサポートはするつもりですが、サポートの義務までは負わないものとさせていただきます。ご了承ください。
 
 
 ### 利用条件・免責など
