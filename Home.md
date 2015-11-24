@@ -1,4 +1,4 @@
-chaika+api
+chaika-api
 ==========
 
 Firefox に 2ch専用ブラウザ相当の機能を追加するアドオンである [chaika](https://github.com/chaika/chaika) に、非公式な 2ch API サポート機能を組み込もうというプロジェクトです。
@@ -33,8 +33,14 @@ chaika-1.7.3 および chaika-1.6.3 専用。chaika のプログラムコード�
 サポートなど
 ------------
 
-chaika 2chAPI対応パッチスレ ★2  
-http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/
+この chaika-api に関する情報交換は、以下の場所にて行われています(2015/11/24現在)。開発者のハンドル名は「masami ◆U7rHG6DINI」です。
+
+以下の「chaika 2chAPI対応パッチスレ ★2」の方は、規制のため開発者が書き込みできない状態が続いています（2015/11/24現在）。こちらの方に開発者に向けたメッセージを書き込まれても、対応できません。
+
+>chaika 2chAPI対応パッチスレ ★2  
+>http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/  
+>bbs2chreader/chaika Part49  
+>http://anago.2ch.net/test/read.cgi/software/1434991857/
 
 
 GitHub のブランチ構成
