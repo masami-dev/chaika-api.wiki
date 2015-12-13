@@ -1,9 +1,9 @@
 chaika-api
 ==========
 
-Firefox に 2ch専用ブラウザ相当の機能を追加するアドオンである [chaika](https://github.com/chaika/chaika) に、非公式な 2ch API サポート機能を組み込もうというプロジェクトです。
+Firefox に 2ch専用ブラウザ相当の機能を追加するアドオンである [chaika](https://github.com/chaika/chaika) に、非公式な 2ch API サポート機能を組み込むプロジェクトです。
 
-2ch専用ブラウザの新仕様である 2ch API は、2015/03/03 から本格運用が始まりましたが、2chの運営関係者は chaika に対しては 2ch API の使用を認めませんでした。これを受けて、chaika では 2ch API はサポートせず、代わりに他の2ch互換掲示板を広くサポートする方向へ転換し引き続き開発が進められています。
+2ch専用ブラウザの新仕様である 2ch API は、2015/03/03 から本格運用が始まりましたが、2chの運営関係者は chaika に対しては 2ch API の使用を認めませんでした。これを受けて、chaika では 2ch API はサポートせず、代わりに他の2ch互換掲示板を広くサポートする方向へ転換しました。
 
 2ch.net/bbspink.com では 2015/03/13 以降、従来のdat直接アクセスによるログ取得はできなくなり、2ch API 対応専用ブラウザ以外からのアクセスは遮断されました。これ以降、chaika で 2ch.net/bbspink.com のスレッドを表示するには、[2ch専用ブラウザを補佐するローカルプロクシ](http://prokusi.wiki.fc2.com/)を併用する方法がありますが、もう一つの解決策として、chaika そのものに直接 2ch API サポート機能を組み込もうというのがこのプロジェクトです。
 
@@ -20,36 +20,39 @@ Firefox に 2ch専用ブラウザ相当の機能を追加するアドオンで�
 chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika の作成者・開発者・寄付者/貢献者とされる方々は、このプロジェクトには一切関与しておりません。
 
 
-現時点でのリリース物
---------------------
+プロジェクトのリリース物
+------------------------
 
-####2ch API 拡張パッチ for chaika
+#### chaika-api
 
-chaika-1.7.3 および chaika-1.6.3 専用。chaika のプログラムコードを直接改造して 2ch API サポート機能を組み込むものです。
+[オリジナル版 chaika](https://github.com/chaika/chaika) を基に、当プロジェクトで独自に開発した 2ch API サポートコードを組み込んでアドオンパッケージとしてまとめた、カスタム版 chaika です。2ch API 機能の追加だけでなく、オリジナル版では未修正の不具合も幾つか修正されています。
 
-* **[api011.zip](files/api011.zip)** - v0.11 2015/06/29 - MD5:9eda9b4942fb886a88d3d922d4260e7a
+アドオンパッケージは Mozilla プロジェクトからの事前審査およびコード署名を受けていますので、アドオン署名が必要なバージョンの Firefox でも問題なく使用できます。
+
+オリジナル版 chaika とは別のアドオンとして Firefox に認識されますので、インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください。
+
+* **[chaika-api 1.8.0.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.2)** - 2015/12/13 - chaika 1.8.0 ベース - Firefox 38～ に対応
+* **[chaika-api 1.7.3.11](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.11)** - 2015/12/11 - chaika 1.7.3 ベース - Firefox 24～43 に対応（※）
+* **[chaika-api 1.6.3.11](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.11)** - 2015/12/11 - chaika 1.6.3 ベース - Firefox 17～43 に対応（※）
+
+（※）chaika 1.7.3/1.6.3 ベースのバージョンは、Firefox 44 以降で使用すると一部の機能が動作しないなどの現象が発生します。
+
+#### 2ch API 拡張パッチ
+
+chaika 1.7.3/1.6.3 向け。オリジナル版の chaika を直接改造して 2ch API サポート機能を組み込むためのパッチキットです。
+
+プロジェクトのリリースは上記の chaika-api へ移行しましたので、今後はパッチキットとしてのリリース予定はありません。過去のバージョンは [[旧バージョン保管所]] で公開しております。
 
 
 サポートなど
 ------------
 
-この chaika-api に関する情報交換は、以下の場所にて行われています(2015/11/24現在)。開発者のハンドル名は「masami ◆U7rHG6DINI」です。
+この chaika-api に関する情報交換は、以下の場所にて行われています(2015/12/14現在)。開発者のハンドル名は「masami ◆U7rHG6DINI」です。
 
-以下の「chaika 2chAPI対応パッチスレ ★2」の方は、規制のため開発者が書き込みできない状態が続いています（2015/11/24現在）。こちらの方に開発者に向けたメッセージを書き込まれても、対応できません。
+以下の「chaika 2chAPI対応パッチスレ ★2」の方は、規制のため開発者が書き込みできない状態が続いています（2015/12/14現在）。こちらの方に開発者に向けたメッセージを書き込まれても、対応できません。
 
->chaika 2chAPI対応パッチスレ ★2  
->http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/  
 >bbs2chreader/chaika Part49  
->http://anago.2ch.net/test/read.cgi/software/1434991857/
+>http://anago.2ch.net/test/read.cgi/software/1434991857/  
+>chaika 2chAPI対応パッチスレ ★2  
+>http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/
 
-
-GitHub のブランチ構成
----------------------
-
-#### [develop+api](https://github.com/masami-dev/chaika-api/tree/develop+api) ブランチ
-
-[chaika の開発ブランチ(develop)](https://github.com/chaika/chaika/tree/develop) に対して、上記の「2ch API 拡張パッチ」を適用したものです。トップの README.md には、ベースとなっている chaika 開発ブランチのコミットハッシュ・日時などを追加してあります。
-
-chaika の開発状況（内部の仕様変更など）に応じて 2ch API 拡張パッチの方を修正したり、2ch API 拡張パッチそのものの小規模な改良などをこのブランチで行なっています。
-
-[chaika 本家の開発ブランチ(develop)](https://github.com/chaika/chaika/tree/develop) とは常に同期しているわけではございません。本家開発ブランチの作業状況にもよりますが、概ね1～2週間間隔で同期を行なっています。
