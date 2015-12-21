@@ -1,0 +1,45 @@
+chaika-api 1.8.0 リリースノート
+-------------------------------
+
+chaika 1.8.0 を基にして、2ch API サポートを追加したカスタム版 chaika です。そのほか、オリジナル版では未修正の不具合も幾つか修正されています。
+
+この chaika-api の制作は、オリジナル版 chaika の開発には関わりを持たない者が行なっています。オリジナル版 chaika の開発者は、この chaika-api への直接的な関与はしておりません。
+
+
+### 使用上の注意
+
+この chaika-api は、オリジナル版 chaika とは別のアドオンとして Firefox に認識され、オリジナル版との共存はできません。そのため、**インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください**。ログや設定などは全てそのまま引き継がれます。
+
+2ch API サポートは非公式対応となっており、2ch API 機能を働かせるには所定のAPIキーを入力する必要があります。初めて 2ch API 機能を使用する際には、[[2ch API 拡張の説明|付属文書(README)]] を参照の上、必要な初期設定を行なってください。
+
+
+### 公式サイト（一次配布元）
+
+>chaika-api Wiki  
+>https://github.com/masami-dev/chaika-api/wiki
+
+
+### 更新履歴
+
+先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
+
+#### [chaika-api 1.8.0.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.2) - 2015/12/13
+
+* ◎本来はchaikaで開けないURLに対してリダイレクタが働いてしまう不具合を修正
+* 前バージョンの修正で「次のスレッドを検索する」が効かなくなっていたのを修復
+
+#### [chaika-api 1.8.0.11.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.1) - 2015/12/12
+
+* ◎hanabi.2ch.net など特定の名前のサーバにある板が板と認識されない不具合を修正
+* ◎chaikaスレ一覧のURLで、?url= 以降をURLエンコードされていない形式に統一
+* ◎板TOPブラウザ表示で「chaikaで開く」を選ぶと、URLにchaika_force_browser=1が残るのを修正
+* 不具合報告テンプレートの関連アドオンリストに chaika-api が現れる現象を修正
+
+#### [chaika-api 1.8.0.11](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11) - 2015/12/10
+
+chaika-api 1.8.x 系最初のバージョン。chaika 1.8.0 ベース。
+
+* ◎2ch API サポートの追加 (2ch API extension v0.11a)
+* ◎サイドバーのメニューに chaika-api プロジェクトホームへのリンクを追加
+* ◎スレ一覧上部の板名表示が一部の2ch実況板では「実況せんかいｺﾞﾙｧ！」となるのを修正
+
