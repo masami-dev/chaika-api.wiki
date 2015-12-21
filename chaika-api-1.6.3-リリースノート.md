@@ -1,0 +1,47 @@
+chaika-api 1.6.3 リリースノート
+-------------------------------
+
+chaika 1.6.3 を基にして、2ch API サポートをはじめ幾つかの機能を追加したカスタム版 chaika です。そのほか、オリジナル版では未修正の不具合も幾つか修正されています。
+
+この chaika-api の制作は、オリジナル版 chaika の開発には関わりを持たない者が行なっています。オリジナル版 chaika の開発者は、この chaika-api への直接的な関与はしておりません。
+
+
+### 使用上の注意
+
+この chaika-api は、オリジナル版 chaika とは別のアドオンとして Firefox に認識され、オリジナル版との共存はできません。そのため、**インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください**。ログや設定などは全てそのまま引き継がれます。
+
+2ch API サポートは非公式対応となっており、2ch API 機能を働かせるには所定のAPIキーを入力する必要があります。初めて 2ch API 機能を使用する際には、[[2ch API 拡張の説明|付属文書(README)]] を参照の上、必要な初期設定を行なってください。
+
+
+### 制限事項など
+
+このバージョンの chaika-api は、Firefox 44 以降で使用すると一部の機能が動作しないなどの不具合が発生することが確認されています。Firefox 44 以降で使用する場合は、[[chaika-api 1.8.x|chaika api 1.8.x リリースノート]] シリーズをお使いください。
+
+
+### 公式サイト（一次配布元）
+
+>chaika-api Wiki  
+>https://github.com/masami-dev/chaika-api/wiki
+
+
+### 更新履歴
+
+先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
+
+#### [chaika-api 1.6.3.11](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.11) - 2015/12/10
+
+chaika-api 1.6.3 系最初のバージョン。chaika 1.6.3 ベース。  
+末尾の (XXX.zip) という表記は、[公式アップローダー](http://bbs2ch.osdn.jp/uploader/upload.php) にあるパッチが元になっていることを表します。
+
+* ◎2ch API サポートの追加 (2ch API extension v0.11a)
+* ◎サイドバーのスレッド検索に ff2ch.syoboi.jp を追加 ([767.zip](http://bbs2ch.osdn.jp/uploader/img/767.zip))
+* ◎2ch.net と bbspink.com ドメインの BE 2.0 ログインに対応 ([818.zip](http://bbs2ch.osdn.jp/uploader/img/818.zip))
+* ◎外部板に対する動作を2chと同等にできる機能を追加 ([819.zip](http://bbs2ch.osdn.jp/uploader/img/819.zip))
+* ◎スレタイの [転載禁止] ©2ch.net などを消去して表示できる機能を追加 ([833.zip](http://bbs2ch.osdn.jp/uploader/img/833.zip))
+* ◎defaultmail.txt/defaultname.txt で適用対象を指定できるようにした ([833.zip](http://bbs2ch.osdn.jp/uploader/img/833.zip))
+* ◎スレッドタイトルの©マークが正常に表示されない現象を修正 ([833.zip](http://bbs2ch.osdn.jp/uploader/img/833.zip))
+* ◎スレ一覧などの右メニューから「ブラウザで開く」を選んでもchaikaで開いてしまう不具合を修正
+* ◎板URLリンクを右クリックして「リンク先を chaika で開く」を選んでも反応しない不具合を修正
+* ◎スレ一覧上部の板名表示が一部の2ch実況板では「実況せんかいｺﾞﾙｧ！」となるのを修正
+* ◎サーバーによってdat落ちを認識できず正しく過去ログを取得できない問題を修正
+
