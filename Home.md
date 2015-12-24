@@ -27,15 +27,15 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 [オリジナル版 chaika](https://github.com/chaika/chaika) を基に、当プロジェクトで独自に開発した 2ch API サポートコードを組み込んでアドオンパッケージとしてまとめた、カスタム版 chaika です。2ch API 機能の追加だけでなく、オリジナル版では未修正の不具合も幾つか修正されています。
 
-アドオンパッケージは Mozilla プロジェクトからの事前審査およびコード署名を受けていますので、アドオン署名が必要なバージョンの Firefox でも問題なく使用できます。
+アドオンパッケージは Mozilla プロジェクトのコード署名が付加されていますので、アドオン署名が必要なバージョンの Firefox でも問題なく使用できます。
 
 オリジナル版 chaika とは別のアドオンとして Firefox に認識されますので、インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください。
 
 * **[chaika-api 1.8.0.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.2)** - 2015/12/13 - chaika 1.8.0 ベース - Firefox 38～ に対応
-* **[chaika-api 1.7.3.11](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.11)** - 2015/12/11 - chaika 1.7.3 ベース - Firefox 24～43 に対応（※）
-* **[chaika-api 1.6.3.11](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.11)** - 2015/12/11 - chaika 1.6.3 ベース - Firefox 17～43 に対応（※）
+* **[chaika-api 1.7.3.11.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.11.1)** - 2015/12/24 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
+* **[chaika-api 1.6.3.11.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.11.1)** - 2015/12/24 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
 
-（※）chaika 1.7.3/1.6.3 ベースのバージョンは、Firefox 44 以降で使用すると一部の機能が動作しないなどの現象が発生します。
+（※）chaika 1.7.3/1.6.3 ベースのバージョンは、マルチプロセス Firefox (Electrolysis, e10s) では正常に動作しません。
 
 #### 2ch API 拡張パッチ
 
@@ -66,7 +66,7 @@ GitHub のブランチ構成
 
 以下に説明する2種類のタグが付けられており、そのタグによって加えられている変更内容が異なります。
 
-##### [chaika-api-1.8.0.11.2](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.8.0.11.2), [chaika-api-1.7.3.11](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.7.3.11), [chaika-api-1.6.3.11](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.6.3.11) などの形式のタグ
+##### [chaika-api-1.8.0.11.2](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.8.0.11.2), [chaika-api-1.7.3.11.1](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.7.3.11.1), [chaika-api-1.6.3.11.1](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.6.3.11.1) などの形式のタグ
 
 上の [プロジェクトのリリース物](#プロジェクトのリリース物) で説明されている [chaika-api](#chaika-api-1) のリリースバージョンに付けられるタグです。
 
