@@ -31,7 +31,7 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 オリジナル版 chaika とは別のアドオンとして Firefox に認識されますので、インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください。
 
-* **[chaika-api 1.8.0.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.2)** - 2015/12/13 - chaika 1.8.0 ベース - Firefox 38～ に対応
+* **[chaika-api 1.8.0.11.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.3)** - 2015/12/30 - chaika 1.8.0 ベース - Firefox 38～ に対応
 * **[chaika-api 1.7.3.11.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.11.1)** - 2015/12/24 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
 * **[chaika-api 1.6.3.11.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.11.1)** - 2015/12/24 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
 
@@ -66,7 +66,7 @@ GitHub のブランチ構成
 
 以下に説明する2種類のタグが付けられており、そのタグによって加えられている変更内容が異なります。
 
-##### [chaika-api-1.8.0.11.2](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.8.0.11.2), [chaika-api-1.7.3.11.1](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.7.3.11.1), [chaika-api-1.6.3.11.1](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.6.3.11.1) などの形式のタグ
+##### [chaika-api-1.8.0.11.3](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.8.0.11.3), [chaika-api-1.7.3.11.1](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.7.3.11.1), [chaika-api-1.6.3.11.1](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.6.3.11.1) などの形式のタグ
 
 上の [プロジェクトのリリース物](#プロジェクトのリリース物) で説明されている [chaika-api](#chaika-api-1) のリリースバージョンに付けられるタグです。
 
