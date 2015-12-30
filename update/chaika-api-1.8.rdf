@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<RDF:RDF xmlns:em="http://www.mozilla.org/2004/em-rdf#"
+         xmlns:NC="http://home.netscape.com/NC-rdf#"
+         xmlns:RDF="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <RDF:Description RDF:about="rdf:#$4kfVrT"
+                   em:id="{ec8030f7-c20a-464f-9b0e-13a3a9e97384}"
+                   em:minVersion="38.0"
+                   em:maxVersion="42.*"
+                   em:updateLink="https://github.com/masami-dev/chaika-api/releases/download/chaika-api-1.8.0.11.3/chaika_api-1.8.0.11.3-fx.xpi"
+                   em:updateHash="sha1:bb79e3d609bf361e5667e50f36f15648ac43f367" />
+  <RDF:Description RDF:about="rdf:#$1kfVrT"
+                   em:version="1.8.0.11.3">
+    <em:targetApplication RDF:resource="rdf:#$4kfVrT"/>
+  </RDF:Description>
+  <RDF:Description RDF:about="urn:mozilla:extension:chaika-api@software.2ch.net">
+    <em:updates RDF:resource="rdf:#$0kfVrT"/>
+  </RDF:Description>
+  <RDF:Seq RDF:about="rdf:#$0kfVrT">
+    <RDF:li RDF:resource="rdf:#$1kfVrT"/>
+  </RDF:Seq>
+</RDF:RDF>
