@@ -35,6 +35,16 @@ chaika 1.8.0 を基にして、2ch API サポートを追加したカスタム�
 
 先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
 
+#### [chaika-api 1.8.0.11.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.3) - 2015/12/30
+
+* アドオンマネージャによるアドオン自動更新が有効になりました（自動更新は次バージョンから）
+* サイドバーのメニューに追加されていた chaika-api ホームのリンクを除去
+* ◎サイドバーのメニューに chaika-api の組み込みリリースノートを開くリンクを追加
+* ◎chaikaで開けないURLに対してリダイレクタが働いてしまう不具合について再度修正
+* ◎[CBM Custom BBS Menu](http://kita.jikkyo.org/cbm/) でサポートされている主要な掲示板を認識するようにした
+* ◎設定の「外部板・BBSMENU取得元を追加する」ボタンが効いていなかった不具合を修正
+* ◎そのほか、細かな不具合をいくつか修正
+
 #### [chaika-api 1.8.0.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.2) - 2015/12/13
 
 * ◎本来はchaikaで開けないURLに対してリダイレクタが働いてしまう不具合を修正
