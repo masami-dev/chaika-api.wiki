@@ -35,6 +35,10 @@ chaika 1.8.0 を基にして、2ch API サポートを追加したカスタム�
 
 先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
 
+#### [chaika-api 1.8.0.11.4](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.4) - 2016/01/03
+
+* 前バージョンの修正で、開けないURLを稀にスレッドと誤認識するようになっていたのを再修正
+
 #### [chaika-api 1.8.0.11.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.3) - 2015/12/30
 
 * アドオンマネージャによるアドオン自動更新が有効になりました（自動更新は次バージョンから）
