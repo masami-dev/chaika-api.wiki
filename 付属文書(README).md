@@ -68,18 +68,6 @@
 >https://github.com/masami-dev/chaika-api/wiki
 
 
-### サポートなど
-
-この 2ch API extension for chaika に関する情報交換は、以下の場所にて行われています(2015/11/24現在)。このソフトの開発者のハンドル名は「masami ◆U7rHG6DINI」です。
-
->chaika 2chAPI対応パッチスレ ★2  
->http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/  
->bbs2chreader/chaika Part49  
->http://anago.2ch.net/test/read.cgi/software/1434991857/
-
-chaika について何か不具合などを質問・報告するときは、chaika 1.7.0 以降であれば「不具合報告テンプレート」を使用してください。chaika の書き込みウィザード右下の「ツール」ボタンをクリック →「不具合報告テンプレートの挿入」を選び、【不具合の内容・再現手順】の下に内容を書き込んでください。
-
-
 ### 利用条件・免責など
 
 この 2ch API extension for chaika の使用・再利用の条件やライセンスなどについては chaika 本体に準じるものとします。

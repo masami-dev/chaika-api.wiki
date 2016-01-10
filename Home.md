@@ -49,7 +49,7 @@ chaika 1.7.3/1.6.3 向け。オリジナル版の chaika を直接改造して 2
 
 #### Twitter
 
-開発者の Twitter アカウントは [@masami_dev](https://twitter.com/masami_dev) です。この chaika-api のほか、chaika や Firefox に関する話題のみを扱っている専用アカウントです。
+開発者の Twitter アカウントは [@masami_dev](https://twitter.com/masami_dev) です。この chaika-api のほか、chaika や Firefox に関わる話題などを扱っている専用アカウントです。
 
 #### 掲示板
 
