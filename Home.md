@@ -63,32 +63,28 @@ chaika 1.7.3/1.6.3 向け。オリジナル版の chaika を直接改造して 2
 >http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/
 
 
-GitHub のブランチ構成
----------------------
+GitHub リポジトリのブランチ構成
+-------------------------------
 
-#### [1.8.x+api](https://github.com/masami-dev/chaika-api/tree/1.8.x+api), [1.7.3+api](https://github.com/masami-dev/chaika-api/tree/1.7.3+api), [1.6.3+api](https://github.com/masami-dev/chaika-api/tree/1.6.3+api) ブランチ
+註：2016/01/11 にブランチ名を変更しました。旧）1.8.x+api → 新）1.8.x （1.7.3, 1.6.3 についても同様）／ 旧）develop+api → 新）develop-apionly 
 
-それぞれ、chaika 1.8.x系(現在の最新は[1.8.0](https://github.com/chaika/chaika/tree/release/1.8.0)), [1.7.3](https://github.com/chaika/chaika/tree/1.7.3), [1.6.3](https://github.com/chaika/chaika/tree/1.6.3) に対して、2ch API の追加やその他の変更を加えたものです。
+#### [1.8.x](https://github.com/masami-dev/chaika-api/tree/1.8.x), [1.7.3](https://github.com/masami-dev/chaika-api/tree/1.7.3), [1.6.3](https://github.com/masami-dev/chaika-api/tree/1.6.3)
 
-以下に説明する2種類のタグが付けられており、そのタグによって加えられている変更内容が異なります。
+上の [プロジェクトのリリース物](#プロジェクトのリリース物) で説明されている [chaika-api](#chaika-api-1) の元となっているブランチです。
 
-##### [chaika-api-1.8.0.11.5](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.8.0.11.5), [chaika-api-1.7.3.11.1](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.7.3.11.1), [chaika-api-1.6.3.11.1](https://github.com/masami-dev/chaika-api/tree/chaika-api-1.6.3.11.1) などの形式のタグ
+それぞれ、chaika 1.8.x系(現在の最新は[1.8.0](https://github.com/chaika/chaika/tree/release/1.8.0)), [1.7.3](https://github.com/chaika/chaika/tree/1.7.3), [1.6.3](https://github.com/chaika/chaika/tree/1.6.3) に対して、2ch API サポートコードの追加、2ch API に直接関係ない機能の追加、オリジナル版では未修正の不具合の修正、アドオンIDの変更などが行われています。
 
-上の [プロジェクトのリリース物](#プロジェクトのリリース物) で説明されている [chaika-api](#chaika-api-1) のリリースバージョンに付けられるタグです。
+#### [1.8.x-apionly](https://github.com/masami-dev/chaika-api/tree/1.8.x-apionly), [1.7.3-apionly](https://github.com/masami-dev/chaika-api/tree/1.7.3-apionly), [1.6.3-apionly](https://github.com/masami-dev/chaika-api/tree/1.6.3-apionly)
 
-2ch API サポートコード追加の他に、2ch API に直接関係ない機能の追加、オリジナル版では未修正の不具合の修正、アドオンIDの変更などが行われています。
+こちらのブランチは、それぞれのバージョンの chaika に対して 2ch API サポートコードのみを追加した状態のものです。2ch API に関係しない変更は一切加えられておらず、アドオンIDもオリジナル版から変更されていません。
 
-##### [1.8.0+api0.11a](https://github.com/masami-dev/chaika-api/tree/1.8.0+api0.11a), [1.7.3+api0.11a](https://github.com/masami-dev/chaika-api/tree/1.7.3+api0.11a), [1.6.3+api0.11a](https://github.com/masami-dev/chaika-api/tree/1.6.3+api0.11a) などの形式のタグ
+こちらのブランチには [1.8.0+api0.11a](https://github.com/masami-dev/chaika-api/tree/1.8.0+api0.11a) などのタグが付けられており、タグ名の +apiX.XX の数字部分は、そのソースコードに含まれている 2ch API サポートコード([[2ch API extension|付属文書(README)]])のバージョンを表します。現時点での最新は 0.11a です。
 
-この形式のタグが付けられたソースコードは、それぞれのバージョンの chaika に対して 2ch API サポートコードのみを追加した状態のものです。2ch API に関係しない変更は一切加えられておらず、アドオンIDもオリジナル版から変更されていません。
-
-**+apiX.XX** の数字部分は、そのソースコードに含まれている 2ch API サポートコード([[2ch API extension|付属文書(README)]])のバージョンを表します。現時点での最新は 0.11a です。
-
-#### [develop+api](https://github.com/masami-dev/chaika-api/tree/develop+api) ブランチ
+#### [develop-apionly](https://github.com/masami-dev/chaika-api/tree/develop-apionly)
 
 オリジナル版 chaika の [開発ブランチ(develop)](https://github.com/chaika/chaika/tree/develop) に対して、2ch API サポートコードのみを追加した状態のものです。2ch API に関係しない変更は一切加えられておらず、アドオンIDもオリジナル版から変更されていません。
 
 chaika の方と共に、2ch API サポートコードの方にもその時々で変更が加えられる先行開発用ブランチです。
 
-オリジナル版の開発ブランチ(develop)とは常に同期しているわけではございません。トップの [README.md](https://github.com/masami-dev/chaika-api/blob/develop%2Bapi/README.md) には、ベースとなっている chaika 開発ブランチのコミットハッシュ・日時などが追加されています。
+オリジナル版の開発ブランチ(develop)とは常に同期しているわけではございません。トップの [README.md](https://github.com/masami-dev/chaika-api/blob/develop-apionly/README.md) には、ベースとなっている chaika 開発ブランチのコミットハッシュ・日時などが追加されています。
 
