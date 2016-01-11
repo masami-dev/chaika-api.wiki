@@ -1,7 +1,7 @@
 ## [[chaika-api ホーム|Home]]
 - [[プロジェクトのリリース物|Home#プロジェクトのリリース物]]
 - [[サポートなど|Home#サポートなど]]
-- [[GitHub のブランチ構成|Home#github-のブランチ構成]]
+- [[リポジトリのブランチ構成|Home#github-リポジトリのブランチ構成]]
 
 ## chaika-api リリースノート
 - [[chaika-api 1.8.x シリーズ|chaika api 1.8.x リリースノート]]
