@@ -53,14 +53,12 @@ chaika 1.7.3/1.6.3 向け。オリジナル版の chaika を直接改造して 2
 
 #### 掲示板
 
-以下の場所を定期的に巡回しています（2016/01/10現在）。不具合の報告などはこちらでも構いませんが、掲示板での個別の回答はその必要性の高いもののみに限らせていただいています。掲示板での開発者のハンドル名は「masami ◆U7rHG6DINI」です。
+以下の場所を定期的に巡回しています（2016/01/14現在）。不具合の報告などはこちらでも構いませんが、掲示板での個別の回答はその必要性の高いもののみに限らせていただいています。掲示板での開発者のハンドル名は「masami ◆U7rHG6DINI」です。
 
-註：以下の「chaika 2chAPI対応パッチスレ ★2」の方は、規制のため開発者が書き込みできない状態が続いています（2016/01/10現在）。こちらの方では個別の回答は一切できません。
-
->bbs2chreader/chaika Part49  
->http://anago.2ch.net/test/read.cgi/software/1434991857/  
 >chaika 2chAPI対応パッチスレ ★2  
->http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/
+>http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/  
+>bbs2chreader/chaika Part49  
+>http://anago.2ch.net/test/read.cgi/software/1434991857/
 
 
 GitHub リポジトリのブランチ構成
