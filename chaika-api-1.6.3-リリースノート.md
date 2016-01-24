@@ -28,6 +28,12 @@ chaika 1.6.3 を基にして、2ch API サポートをはじめ幾つかの機�
 
 先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
 
+#### [chaika-api 1.6.3.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.11.2) - 2016/01/24
+
+* ◎Firefox 46 以降でスレッド表示が 404 Not Found となり動作しない不具合を修正
+* ◎トリップキーに&<>◆などがあると正しいトリップがプレビューに表示されない現象を修正
+* Firefox 17 で書き込みウィザードが動かなくなっていたのを修復
+
 #### [chaika-api 1.6.3.11.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.11.1) - 2015/12/24
 
 * アドオンマネージャによるアドオン自動更新が有効になりました（自動更新は次バージョンから）
