@@ -17,7 +17,7 @@ Firefox に 2ch専用ブラウザ相当の機能を追加するアドオンで�
 
 もう一つ、これは chaika の公認（公式）プロジェクトでもありません。少なくとも現時点においては、chaika では 2ch API はサポートしないという開発方針をとっています。このような状況を受け、これまで bbs2chreader/chaika に関わった開発者とは全く関係のない人物が（勝手に）行なっているプロジェクトです。
 
-chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika の作成者・開発者・寄付者/貢献者とされる方々は、このプロジェクトには一切関与しておりません。
+chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika の作成者・開発者・寄付者/貢献者とされる方々は、このプロジェクトには関与しておりません。
 
 
 プロジェクトのリリース物
@@ -31,7 +31,7 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 オリジナル版 chaika とは別のアドオンとして Firefox に認識されますので、インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください。
 
-* **[chaika-api 1.8.0.11.5](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.5)** - 2016/01/09 - chaika 1.8.0 ベース - Firefox 38～ に対応
+* **[chaika-api 1.8.0.11.6](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.6)** - 2016/02/19 - chaika 1.8.0 ベース - Firefox 38～ に対応
 * **[chaika-api 1.7.3.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.11.2)** - 2016/01/24 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
 * **[chaika-api 1.6.3.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.11.2)** - 2016/01/24 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
 
@@ -42,6 +42,8 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 chaika 1.7.3/1.6.3 向け。オリジナル版の chaika を直接改造して 2ch API サポート機能を組み込むためのパッチキットです。
 
 プロジェクトのリリースは上記の chaika-api へ移行しましたので、今後はパッチキットとしてのリリース予定はありません。過去のバージョンは [[旧バージョン保管所]] で公開しております。
+
+なお、オリジナル版 chaika に 2ch API サポートのみを追加した状態のソースコードは、[GitHub リポジトリ](#github-リポジトリのブランチ構成) から取得できます。それぞれのブランチのページへ行き Download ZIP ボタンをクリックしてください。
 
 
 サポートなど
