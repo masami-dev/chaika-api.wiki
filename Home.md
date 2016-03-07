@@ -31,9 +31,9 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 オリジナル版 chaika とは別のアドオンとして Firefox に認識されますので、インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください。
 
-* **[chaika-api 1.8.0.11.6](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.0.11.6)** - 2016/02/19 - chaika 1.8.0 ベース - Firefox 38～ に対応
-* **[chaika-api 1.7.3.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.11.2)** - 2016/01/24 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
-* **[chaika-api 1.6.3.11.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.11.2)** - 2016/01/24 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
+* **[chaika-api 1.8.1.12](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.12)** - 2016/03/08 - chaika 1.8.1 ベース - Firefox 38～ に対応
+* **[chaika-api 1.7.3.12](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.12)** - 2016/03/08 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
+* **[chaika-api 1.6.3.12](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12)** - 2016/03/08 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
 
 （※）chaika 1.7.3/1.6.3 ベースのバージョンは、マルチプロセス Firefox (Electrolysis, e10s) では正常に動作しません。
 
@@ -72,13 +72,13 @@ GitHub リポジトリのブランチ構成
 
 上の [プロジェクトのリリース物](#プロジェクトのリリース物) で説明されている [chaika-api](#chaika-api-1) の元となっているブランチです。
 
-それぞれ、chaika 1.8.x系(現在の最新は[1.8.0](https://github.com/chaika/chaika/tree/release/1.8.0)), [1.7.3](https://github.com/chaika/chaika/tree/1.7.3), [1.6.3](https://github.com/chaika/chaika/tree/1.6.3) に対して、2ch API サポートコードの追加、2ch API に直接関係ない機能の追加、オリジナル版では未修正の不具合の修正、アドオンIDの変更などが行われています。
+それぞれ、chaika 1.8.x系(現在の最新は[1.8.1](https://github.com/chaika/chaika/tree/1.8.1)), [1.7.3](https://github.com/chaika/chaika/tree/1.7.3), [1.6.3](https://github.com/chaika/chaika/tree/1.6.3) に対して、2ch API サポートコードの追加、2ch API に直接関係ない機能の追加、オリジナル版では未修正の不具合の修正、アドオンIDの変更などが行われています。
 
 #### [1.8.x-apionly](https://github.com/masami-dev/chaika-api/tree/1.8.x-apionly), [1.7.3-apionly](https://github.com/masami-dev/chaika-api/tree/1.7.3-apionly), [1.6.3-apionly](https://github.com/masami-dev/chaika-api/tree/1.6.3-apionly)
 
 こちらのブランチは、それぞれのバージョンの chaika に対して 2ch API サポートコードのみを追加した状態のものです。2ch API に関係しない変更は一切加えられておらず、アドオンIDもオリジナル版から変更されていません。
 
-こちらのブランチには [1.8.0+api0.11a](https://github.com/masami-dev/chaika-api/tree/1.8.0+api0.11a) などのタグが付けられており、タグ名の +apiX.XX の数字部分は、そのソースコードに含まれている 2ch API サポートコード([[2ch API extension|付属文書(README)]])のバージョンを表します。現時点での最新は 0.11a です。
+こちらのブランチには [1.8.1+api0.12](https://github.com/masami-dev/chaika-api/tree/1.8.1+api0.12) などのタグが付けられており、タグ名の +apiX.XX の数字部分は、そのソースコードに含まれている 2ch API サポートコード([[2ch API extension|付属文書(README)]])のバージョンを表します。現時点での最新は 0.12 です。
 
 #### [develop-apionly](https://github.com/masami-dev/chaika-api/tree/develop-apionly)
 
