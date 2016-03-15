@@ -28,6 +28,12 @@ chaika 1.6.3 を基にして、2ch API サポートをはじめ幾つかの機�
 
 先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
 
+#### [chaika-api 1.6.3.12.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12.1) - 2016/03/16
+
+* ◎chaikaサイドバー板一覧リストを複数選択動作できるようにした
+* ◎2ch.netの新サーバでdat落ちしたスレッドへのアクセスが「エラー:404」と表示されるのを修正
+* ◎Firefox 48 以降で板やスレッドの読み込みが全くできなくなる不具合を修正
+
 #### [chaika-api 1.6.3.12](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12) - 2016/03/08
 
 * 2ch API 拡張部分について、機能の見直しと修正を行いました ([[2ch API extension v0.12|付属文書(README)#更新履歴]])
