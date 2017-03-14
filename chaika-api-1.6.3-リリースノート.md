@@ -28,6 +28,16 @@ chaika 1.6.3 を基にして、2ch API サポートをはじめ幾つかの機�
 
 先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
 
+#### [chaika-api 1.6.3.12.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12.2) - 2017/03/15
+
+* ◎まちBBSの http://machi.to/ で始まる URL を認識できるようにした
+* ◎まちBBSのスレッドURLに対してスレッドリダイレクタが働いていなかった不具合を修正
+* ◎Firefox 50 以降でスレ一覧・ログマネージャからの drag&drop ができない不具合を修正
+* ◎Firefox 53 以降でスレッドリダイレクタの回避ができなくなる不具合を修正
+* ◎Firefox 53 以降でスキンから書き込みウィザードを開けない不具合を修正
+* ◎Firefox 54 以降で chaika 独自のプロキシ設定をするとネットワークエラーになるのを修正
+* ◎そのほか、通常の使用状態では表面化しにくい細かな不具合をいくつか修正
+
 #### [chaika-api 1.6.3.12.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12.1) - 2016/03/16
 
 * ◎chaikaサイドバー板一覧リストを複数選択動作できるようにした
