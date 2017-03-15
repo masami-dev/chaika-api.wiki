@@ -3,6 +3,9 @@
 - [[サポートなど|Home#サポートなど]]
 - [[リポジトリのブランチ構成|Home#github-リポジトリのブランチ構成]]
 
+## [[更新ログ|Project Log]]
+- [[2017年03月15日|Project Log#2017%E5%B9%B403%E6%9C%8815%E6%97%A5chaika-api-181122173122163122]]
+
 ## chaika-api リリースノート
 - [[chaika-api 1.8.x シリーズ|chaika api 1.8.x リリースノート]]
 - [[chaika-api 1.7.3 シリーズ|chaika api 1.7.3 リリースノート]]
