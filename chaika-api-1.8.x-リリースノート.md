@@ -50,6 +50,15 @@ chaika 1.8.1 を基にして、2ch API サポートなどの独自機能を追�
 
 先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
 
+#### [chaika-api 1.8.1.12.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.12.3) - 2017/04/11
+
+* ◎https: で始まるスレッドURL・板URLを正常に認識できるようにした
+* ◎BBSMENU の読み込みで // で始まるURLも正常に認識できるようにした
+* ◎サーバの移転先URLを正しく認識できない場合があるのを修正
+* ◎BBSMENU の読み込みで最新のファイルが取得されない場合があるのを修正
+* ◎NGEx でキャップ共有ID ID:CAP_USER を自動NGIDの対象から除外した
+* ◎NGEx の自動NGIDで同じIDが重複して登録される不具合を修正
+
 #### [chaika-api 1.8.1.12.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.12.2) - 2017/03/15
 
 * ◎ログマネージャにデータベース修復（DATインポート）機能を追加

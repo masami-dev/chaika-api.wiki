@@ -28,6 +28,12 @@ chaika 1.6.3 を基にして、2ch API サポートをはじめ幾つかの機�
 
 先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
 
+#### [chaika-api 1.6.3.12.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12.3) - 2017/04/11
+
+* ◎https: で始まるスレッドURL・板URLを認識できるようにした
+* ◎BBSMENU の読み込みで // で始まるURLも正常に認識できるようにした
+* ◎サーバの移転先URLを正しく認識できない場合があるのを修正
+
 #### [chaika-api 1.6.3.12.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12.2) - 2017/03/15
 
 * ◎まちBBSの http://machi.to/ で始まる URL を認識できるようにした
