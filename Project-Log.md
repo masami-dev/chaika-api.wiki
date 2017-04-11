@@ -1,7 +1,47 @@
 更新ログ
 --------
 
-## 2017年03月15日（chaika-api [1.8.1.12.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.12.2)/[1.7.3.12.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.12.2)/[1.6.3.12.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12.2)）
+## 2017年04月11日 - chaika-api 1.8.1.12.3
+
+### chaika-api [1.8.1.12.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.12.3)/[1.7.3.12.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.12.3)/[1.6.3.12.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12.3) をリリース
+
+今回の主な修正点は、2ch.net/bbspink.com の常時SSL化への対応です。https://egg.2ch.net/software/ のような https: で始まる板・スレッドについても問題なく動作するようにしました。
+
+アドレスバーに表示される URL が `http://127.0.0.1:8823/thread/https://` `chaika://board/https://` `chrome://chaika/content/board/page.xul?url=https://` の時は、スレ一覧の取得や書き込みの送信など、そのサーバへの通信が自動的に SSL 経由になります。
+
+ただし、https: での読み込みはできても書き込みには対応できていないサーバも現時点では存在していて、その場合は「Referrer が正しくない」という内容のエラーが返されて書き込みが拒否されます。
+
+#### 修正点（３バージョン共通）
+
+* https: で始まるスレッドURL・板URLを正常に認識できるようにした
+
+* サーバの移転先URLを正しく認識できない場合があるのを修正  
+→http://egg.2ch.net/test/read.cgi/software/1456242876/745-755
+
+	http: と https: の両方に対応させるため、サーバの移転先を //hawk.2ch.net/livejupiter/ というような形式の URL で通知してくるケースが出てきました。これも URL としては正当なものですが今までは正しく認識できていませんでしたので修正を行いました。
+
+* BBSMENU の読み込みで // で始まるURLも正常に認識できるようにした
+
+	上と同様に、BBSMENU で示される板URLがこの形式になっても正しく認識できるようにしました。現時点では BBSMENU にそのような仕様変更はありませんが、将来的にどのような仕様変更が行われるか予測できませんので、予防的措置として修正を行いました。
+
+#### 修正点（1.8.1.12.3 と 1.7.3.12.3）
+
+* NGEx でキャップ共有ID ID:CAP_USER を自動NGIDの対象から除外した  
+→http://egg.2ch.net/test/read.cgi/software/1456242876/741-744  
+→http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1435322223/918-926
+
+* NGEx の自動NGIDで同じIDが重複して登録される不具合を修正  
+→http://egg.2ch.net/test/read.cgi/software/1456242876/722-724
+
+#### 修正点（1.8.1.12.3 のみ）
+
+* BBSMENU の読み込みで最新のファイルが取得されない場合があるのを修正
+
+------------------------------------------------
+
+## 2017年03月15日 - chaika-api 1.8.1.12.2
+
+### chaika-api [1.8.1.12.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.12.2)/[1.7.3.12.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.12.2)/[1.6.3.12.2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12.2) をリリース
 
 Firefox のバージョンアップに伴って新たに発生した不具合への対応が主な修正点です。1.8.1.12.2 には、http://potato.2ch.net/test/read.cgi/software/1456242876/56 にて提供されたパッチを統合しました。
 
