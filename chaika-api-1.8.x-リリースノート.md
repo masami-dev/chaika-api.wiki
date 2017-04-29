@@ -50,6 +50,14 @@ chaika 1.8.1 を基にして、2ch API サポートなどの独自機能を追�
 
 先頭の◎は、ベースとなっているオリジナル版 chaika に対する変更点であることを表します。
 
+#### [chaika-api 1.8.1.13pre1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13pre1) - 2017/04/29
+
+* 2ch API の設定に「API対象ドメイン」の項目を追加 ([[2ch API extension v0.13|付属文書(README)#更新履歴]])
+* ◎e10s 環境下で ImageViewURLReplace.dat が正常に動作しない不具合を修正
+* ◎スレ一覧の「フィルタ」の入力欄が Windows 7 で必要以上に横長になる現象について対処
+* ◎スレ一覧・ログマネージャのリストを昇順降順交互にソート順が切り替わる一般的な形式にした
+* ◎スレ一覧・ログマネージャのリストでセルの左右にマージンを入れてレイアウトを微調整した
+
 #### [chaika-api 1.8.1.12.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.12.3) - 2017/04/11
 
 * ◎https: で始まるスレッドURL・板URLを正常に認識できるようにした
