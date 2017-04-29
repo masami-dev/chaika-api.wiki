@@ -37,13 +37,9 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 （※）chaika 1.7.3/1.6.3 ベースのバージョンは、マルチプロセス Firefox (Electrolysis, e10s) では正常に動作しません。
 
-#### 2ch API 拡張パッチ
+#### chaika-api テスト版
 
-chaika 1.7.3/1.6.3 向け。オリジナル版の chaika を直接改造して 2ch API サポート機能を組み込むためのパッチキットです。
-
-プロジェクトのリリースは上記の chaika-api へ移行しましたので、今後はパッチキットとしてのリリース予定はありません。過去のバージョンは [[旧バージョン保管所]] で公開しております。
-
-なお、オリジナル版 chaika に 2ch API サポートのみを追加した状態のソースコードは、[GitHub リポジトリ](#github-リポジトリのブランチ構成) から取得できます。それぞれのブランチのページへ行き Download ZIP ボタンをクリックしてください。
+* **[chaika-api 1.8.1.13pre1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13pre1)** - 2017/04/29
 
 
 サポートなど
@@ -55,12 +51,12 @@ chaika 1.7.3/1.6.3 向け。オリジナル版の chaika を直接改造して 2
 
 #### 掲示板
 
-以下の場所を定期的に巡回しています（2016/01/14現在）。不具合の報告などはこちらでも構いませんが、掲示板での個別の回答はその必要性の高いもののみに限らせていただいています。掲示板での開発者のハンドル名は「masami ◆U7rHG6DINI」です。
+以下の場所を定期的に巡回しています（2017/04/29 現在）。不具合の報告などはこちらでも構いませんが、掲示板での個別の回答はその必要性の高いもののみに限らせていただいています。掲示板での開発者のハンドル名は「masami ◆U7rHG6DINI」です。
 
->chaika 2chAPI対応パッチスレ ★2  
->http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1432137818/  
->bbs2chreader/chaika Part49  
->http://anago.2ch.net/test/read.cgi/software/1434991857/
+>chaika 2chAPI対応パッチスレ ★3  
+>http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1491634793/  
+>bbs2chreader/chaika Part50  
+>http://egg.2ch.net/test/read.cgi/software/1456242876/
 
 
 GitHub リポジトリのブランチ構成
@@ -78,13 +74,11 @@ GitHub リポジトリのブランチ構成
 
 こちらのブランチは、それぞれのバージョンの chaika に対して 2ch API サポートコードのみを追加した状態のものです。2ch API に関係しない変更は一切加えられておらず、アドオンIDもオリジナル版から変更されていません。
 
-こちらのブランチには [1.8.1+api0.12](https://github.com/masami-dev/chaika-api/tree/1.8.1+api0.12) などのタグが付けられており、タグ名の +apiX.XX の数字部分は、そのソースコードに含まれている 2ch API サポートコード([[2ch API extension|付属文書(README)]])のバージョンを表します。現時点での最新は 0.12 です。
+こちらのブランチには [1.8.1+api0.13](https://github.com/masami-dev/chaika-api/tree/1.8.1+api0.13) などのタグが付けられており、タグ名の +apiX.XX の数字部分は、そのソースコードに含まれている 2ch API サポートコード([[2ch API extension|付属文書(README)]])のバージョンを表します。現時点での最新は 0.13 です。
 
 #### [develop-apionly](https://github.com/masami-dev/chaika-api/tree/develop-apionly)
 
 オリジナル版 chaika の [開発ブランチ(develop)](https://github.com/chaika/chaika/tree/develop) に対して、2ch API サポートコードのみを追加した状態のものです。2ch API に関係しない変更は一切加えられておらず、アドオンIDもオリジナル版から変更されていません。
-
-chaika の方と共に、2ch API サポートコードの方にもその時々で変更が加えられる先行開発用ブランチです。
 
 オリジナル版の開発ブランチ(develop)とは常に同期しているわけではございません。トップの [README.md](https://github.com/masami-dev/chaika-api/blob/develop-apionly/README.md) には、ベースとなっている chaika 開発ブランチのコミットハッシュ・日時などが追加されています。
 
