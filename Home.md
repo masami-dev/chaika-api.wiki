@@ -39,7 +39,7 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 #### chaika-api テスト版
 
-* **[chaika-api 1.8.1.13pre1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13pre1)** - 2017/04/29
+* **[chaika-api 1.8.1.13pre2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13pre2)** - 2017/05/21
 
 
 サポートなど
