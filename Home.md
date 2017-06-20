@@ -31,15 +31,11 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 オリジナル版 chaika とは別のアドオンとして Firefox に認識されますので、インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください。
 
-* **[chaika-api 1.8.1.12.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.12.3)** - 2017/04/11 - chaika 1.8.1 ベース - Firefox 38～ に対応
-* **[chaika-api 1.7.3.12.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.12.3)** - 2017/04/11 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
-* **[chaika-api 1.6.3.12.3](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.12.3)** - 2017/04/11 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
+* **[chaika-api 1.8.1.13](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13)** - 2017/06/20 - chaika 1.8.1 ベース - Firefox 38～ に対応
+* **[chaika-api 1.7.3.13](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.13)** - 2017/06/20 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
+* **[chaika-api 1.6.3.13](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.13)** - 2017/06/20 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
 
 （※）chaika 1.7.3/1.6.3 ベースのバージョンは、マルチプロセス Firefox (Electrolysis, e10s) では正常に動作しません。
-
-#### chaika-api テスト版
-
-* **[chaika-api 1.8.1.13pre2](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13pre2)** - 2017/05/21
 
 
 サポートなど
@@ -55,8 +51,8 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 >chaika 2chAPI対応パッチスレ ★3  
 >http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1491634793/  
->bbs2chreader/chaika Part50  
->http://egg.2ch.net/test/read.cgi/software/1456242876/
+>bbs2chreader/chaika Part51  
+>http://egg.2ch.net/test/read.cgi/software/1494582207/
 
 
 GitHub リポジトリのブランチ構成
