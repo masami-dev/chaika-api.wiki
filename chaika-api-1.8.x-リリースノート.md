@@ -63,6 +63,16 @@ chaika 1.7.3 までとは異なり、chaika 1.8.0 以降では何もしなくて
 
 ### 更新履歴
 
+#### [chaika-api 1.8.1.13.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13.1) - 2017/10/04
+
+* 2ch API の設定「API対象ドメイン」に 5ch.net を追加
+* 5ch.net ドメインを 2ch.net の別名として認識させるようにした
+* スレ一覧において新着スレッドをマークする機能を追加
+* NGEx の有効期限プリセットに「次の木曜日」を追加
+* スレ一覧にて更新ボタンなどがウィンドウの右外側へ押し出される場合があるのを修正
+* スレ一覧にてdat落ちした古いスレッドが現行サーバ名のURLで開かれていたのを修正
+* Webブラウザ浪人ログインサービスのSIDが書き込みウィザードで送信されてしまう現象を修正
+
 #### [chaika-api 1.8.1.13.1pre1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13.1pre1) - 2017/08/03
 
 * スレ一覧・ログマネージャにて絵文字などの Unicode 固有文字を正しく表示するようにした

@@ -38,6 +38,12 @@ chaika 1.7.3 を基にして、2ch API サポートをはじめ幾つかの機�
 
 ### 更新履歴
 
+#### [chaika-api 1.7.3.13.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.13.1) - 2017/10/04
+
+* 2ch API の設定「API対象ドメイン」に 5ch.net を追加
+* 5ch.net ドメインを 2ch.net の別名として認識させるようにした
+* Menu Wizard を併用したとき chaika メニューが表示されなくなる現象について対処
+
 #### [chaika-api 1.7.3.13](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.13) - 2017/06/20
 
 * 2ch API の設定に「API対象ドメイン」の項目を追加 ([[2ch API extension v0.13|付属文書(README)#更新履歴]])
