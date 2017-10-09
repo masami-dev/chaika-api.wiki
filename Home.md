@@ -32,6 +32,9 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 オリジナル版 chaika とは別のアドオンとして Firefox に認識されますので、インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください。
 
 * **[chaika-api 1.8.1.13.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13.1)** - 2017/10/04 - chaika 1.8.1 ベース - Firefox 38～ に対応
+
+以下の chaika 1.7.3/1.6.3 ベースのバージョンは、使い勝手などの理由で旧版を使い続けたいという要望に応えるためにリリースしているものです。特に理由のない限り、上の chaika 1.8.1 ベースのものをお使いください。
+
 * **[chaika-api 1.7.3.13.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.13.1)** - 2017/10/04 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
 * **[chaika-api 1.6.3.13.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.13.1)** - 2017/10/04 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
 
