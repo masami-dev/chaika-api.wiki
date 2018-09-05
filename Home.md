@@ -31,12 +31,12 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 
 オリジナル版 chaika とは別のアドオンとして Firefox に認識されますので、インストール前に必ず、アドオンマネージャにてオリジナル版 chaika を削除してください。
 
-* **[chaika-api 1.8.1.13.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13.1)** - 2017/10/04 - chaika 1.8.1 ベース - Firefox 38～ に対応
+* **[chaika-api 1.8.1.14](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.14)** - 2018/09/05 - chaika 1.8.1 ベース - Firefox 38～ に対応
 
 以下の chaika 1.7.3/1.6.3 ベースのバージョンは、使い勝手などの理由で旧版を使い続けたいという要望に応えるためにリリースしているものです。特に理由のない限り、上の chaika 1.8.1 ベースのものをお使いください。
 
-* **[chaika-api 1.7.3.13.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.13.1)** - 2017/10/04 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
-* **[chaika-api 1.6.3.13.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.13.1)** - 2017/10/04 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
+* **[chaika-api 1.7.3.14](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.14)** - 2018/09/05 - chaika 1.7.3 ベース - Firefox 24～ に対応（※）
+* **[chaika-api 1.6.3.14](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.14)** - 2018/09/05 - chaika 1.6.3 ベース - Firefox 17～ に対応（※）
 
 （※）chaika 1.7.3/1.6.3 ベースのバージョンは、マルチプロセス Firefox (Electrolysis, e10s) では正常に動作しません。
 
@@ -44,18 +44,18 @@ chaika の現在の開発者であるnodaguti氏を含め、bbs2chreader/chaika 
 サポートなど
 ------------
 
+**この chaika-api シリーズは、2018/09/05 リリースの上記バージョンをもちまして開発を終了しました。** サポートも原則として終了していますので、開発者からの返答などは期待しないでください。
+
 #### Twitter
 
-開発者の Twitter アカウントは [@masami_dev](https://twitter.com/masami_dev) です。この chaika-api のほか、chaika や Firefox に関わる話題などを扱っている専用アカウントです。
+Twitter アカウント [@masami_dev](https://twitter.com/masami_dev)
 
 #### 掲示板
 
-以下の場所を定期的に巡回しています（2017/04/29 現在）。不具合の報告などはこちらでも構いませんが、掲示板での個別の回答はその必要性の高いもののみに限らせていただいています。掲示板での開発者のハンドル名は「masami ◆U7rHG6DINI」です。
+掲示板での開発者のハンドル名は「masami ◆U7rHG6DINI」です。
 
 >chaika 2chAPI対応パッチスレ ★3  
->http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1491634793/  
->bbs2chreader/chaika Part51  
->http://egg.2ch.net/test/read.cgi/software/1494582207/
+>http://jbbs.shitaraba.net/bbs/read.cgi/computer/44179/1491634793/
 
 
 GitHub リポジトリのブランチ構成
@@ -73,7 +73,7 @@ GitHub リポジトリのブランチ構成
 
 こちらのブランチは、それぞれのバージョンの chaika に対して 2ch API サポートコードのみを追加した状態のものです。2ch API に関係しない変更は一切加えられておらず、アドオンIDもオリジナル版から変更されていません。
 
-こちらのブランチには [1.8.1+api0.13](https://github.com/masami-dev/chaika-api/tree/1.8.1+api0.13) などのタグが付けられており、タグ名の +apiX.XX の数字部分は、そのソースコードに含まれている 2ch API サポートコード([[2ch API extension|付属文書(README)]])のバージョンを表します。現時点での最新は 0.13 です。
+こちらのブランチには [1.8.1+api0.14](https://github.com/masami-dev/chaika-api/tree/1.8.1+api0.14) などのタグが付けられており、タグ名の +apiX.XX の数字部分は、そのソースコードに含まれている 2ch API サポートコード([[2ch API extension|付属文書(README)]])のバージョンを表します。現時点での最新は 0.14 です。
 
 #### [develop-apionly](https://github.com/masami-dev/chaika-api/tree/develop-apionly)
 
