@@ -26,6 +26,14 @@ chaika 1.6.3 を基にして、2ch API サポートをはじめ幾つかの機�
 
 ### 更新履歴
 
+#### [chaika-api 1.6.3.14](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.14) - 2018/09/04
+
+* 2ch API の設定「APIサーバーURL」のホスト名を api.5ch.net へ変更 ([[2ch API extension v0.14|付属文書(README)#更新履歴]])
+* 2ch API の設定でアクセス拒否の対象となっている User-Agent に対して警告を出すようにした
+* 板一覧データ BBSMENU を 5ch.net ドメインのURLで取得するように変更
+* 組み込みの検索機能の request URL を最新のものに更新した
+* そのほか、5ch.net ドメイン対応に関する小規模な修正を行なった
+
 #### [chaika-api 1.6.3.13.1](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.13.1) - 2017/10/04
 
 * 2ch API の設定「API対象ドメイン」に 5ch.net を追加
