@@ -6,10 +6,10 @@
                    em:id="{ec8030f7-c20a-464f-9b0e-13a3a9e97384}"
                    em:minVersion="38.0"
                    em:maxVersion="44.*"
-                   em:updateLink="https://github.com/masami-dev/chaika-api/releases/download/chaika-api-1.8.1.13.1/chaika_api-1.8.1.13.1-fx.xpi"
-                   em:updateHash="sha1:0b650aa4e521482613885730b32581f7763cba08" />
+                   em:updateLink="https://github.com/masami-dev/chaika-api/releases/download/chaika-api-1.8.1.14/chaika_api-1.8.1.14-fx.xpi"
+                   em:updateHash="sha1:070b1f505e89ca5775dd76d01ef55368a5cf60c1" />
   <RDF:Description RDF:about="rdf:#$1kfVrT"
-                   em:version="1.8.1.13.1">
+                   em:version="1.8.1.14">
     <em:targetApplication RDF:resource="rdf:#$4kfVrT"/>
   </RDF:Description>
   <RDF:Description RDF:about="urn:mozilla:extension:chaika-api@software.2ch.net">
