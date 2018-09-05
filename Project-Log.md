@@ -1,6 +1,42 @@
 更新ログ
 --------
 
+## 2018年09月05日 - chaika-api 1.8.1.14
+
+### chaika-api [1.8.1.14](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.14)/[1.7.3.14](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.14)/[1.6.3.14](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.14) をリリース
+
+今回の主な修正点は、前回のリリースで保留になっていた 5ch.net への対応をすべて行なったことです。改良点としては、ログマネージャのデータベース修復機能を強化しました。
+
+なお、本日 2018/09/05 をもちまして [addons.mozilla.org (AMO)](https://addons.mozilla.org/ja/firefox/) における旧型アドオンのサポートが終了し、明日以降は旧型アドオンに対してアドオン署名が受けられなくなります（[Mozilla Add-ons Blog](https://blog.mozilla.org/addons/2018/08/21/timeline-for-disabling-legacy-firefox-add-ons/) / [窓の杜](https://forest.watch.impress.co.jp/docs/news/1139091.html)）。それに合わせて、 **この chaika-api シリーズもこのリリースをもちまして開発終了とさせていただきます。** 今までご利用いただきありがとうございました。
+
+#### 修正点（３バージョン共通）
+
+* 2ch API 設定の「APIサーバーURL」のホスト名を api.5ch.net へ変更 ([[2ch API extension v0.14|付属文書(README)#更新履歴]])
+* 2ch API 設定でアクセス拒否の対象となっている User-Agent に対して警告を出すようにした
+* 板一覧データ BBSMENU を 5ch.net のURLで取得するように変更
+* そのほか、5ch.net ドメイン対応に関する小規模な修正
+* 付属する検索プラグインに動かないものが出てきたので修正、URLなどを最新のものに更新した
+
+#### 機能改良（1.8.1.14 のみ）
+
+* ログマネージャのデータベース修復機能を強化
+
+	- 修復作業中にエラーが起こっても、作業を中断せず続行するようにした。
+
+	- 対応するDATファイルが存在しないスレッドデータをデータベースから削除するようにした。DATのみをエクスプローラなどで削除してしまった場合も修復できるようになります。
+
+	- /outside/ 以下のフォルダに外部板ではないログがある場合、その板の正しいログフォルダへDATファイルの移動を試みるようにした。
+
+		この動作が何の役に立つかというと、ログのあったサーバ名が判っている古いログをインポートするとき、/outside/ 以下の適切なフォルダに置いておくと、そのログ本来のスレッドURLでインポートされます。
+		>例）/outside/anago.2ch.net/software/1424225609.dat  
+		> → /2ch/software/1424225609.dat へ移動  
+		> → http://anago.2ch.net/test/read.cgi/software/1424225609/ としてインポート
+
+		移動先のフォルダに同名のログが既に存在する場合は上書きはされずエラーとなります。  
+		これに関する注意点として、正式対応前に 5ch.net へアクセスした時にできた 5ch.net の古いログが /outside/ 以下に残っている場合があり、これが検出されて移動エラーが出る場合がありますが、該当する古いログはそのまま残しても何の影響もありませんし削除しても問題ないはずです。
+
+------------------------------------------------
+
 ## 2017年06月20日 - chaika-api 1.8.1.13
 
 ### chaika-api [1.8.1.13](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.8.1.13)/[1.7.3.13](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.7.3.13)/[1.6.3.13](https://github.com/masami-dev/chaika-api/releases/tag/chaika-api-1.6.3.13) をリリース
